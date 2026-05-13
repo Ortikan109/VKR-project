@@ -1,0 +1,658 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: rgb(0, 0, 0, 0.8);
+}
+
+p {
+    color: rgb(0, 0, 0, 0.8);
+}
+
+.main-container {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-areas: 
+    "header header"
+    "menu content";
+}
+
+.header {
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+    background-color: rgb(255, 222, 182, 0.8);
+    box-shadow: 0px -80px 35px 90px rgba(255, 222, 182, 0.8);
+    border-bottom: 2px solid rgb(60, 129, 166, 0.7);
+    z-index: 10;
+}
+
+.logo {
+    width: 100px;
+    height: 124px;
+    padding-right: 40px;
+}
+
+.logo_dog {
+    width: 108px;
+    height: auto;
+    margin-left: 15px;
+    margin-top: 16px;
+}
+
+.headline {
+    font-size: 3.4vw;
+    margin-left: 150px;
+}
+
+.person {
+    display: flex;
+    align-items: center;
+    margin-top: 90px;
+}
+
+.reg {
+    margin-right: 20px;
+    font-size: 17px;
+    text-decoration: none;
+    color: rgb(60, 129, 166);
+    background: none;
+    border: none;
+}
+
+.out {
+    padding: 0;
+    font-size: 15px;
+    text-decoration: none;
+    color: rgb(60, 129, 166);
+    background: none;
+    border: none;
+}
+
+.person-account {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.person-name {
+    margin: 0;
+    font-size: 20px;
+    color: black;
+}
+
+.person-account {
+    margin: 0;
+    font-size: 17px;
+    color: rgb(60, 129, 166);
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-right: 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sidebar {
+    grid-area: menu;
+    height: inherit;
+    background-color: rgb(255, 222, 182, 0.8);
+    box-shadow: 0px 30px 35px 90px rgba(255, 222, 182, 0.8);
+}
+
+.content {
+    grid-area: content;
+    height: inherit;
+    box-shadow: 0px 65px 35px 90px rgba(255, 222, 182, 0.8);
+    z-index: 2;
+    background-color: white;
+    border: 2px solid rgb(191, 172, 150);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-left: 34px;
+    padding-top: 50px;
+}
+
+.menu_item {
+    position: relative;
+    font-size: 25px;
+    padding-bottom: 10px;
+    z-index: 99;
+    a {
+        text-decoration: none;
+        color: rgb(60, 129, 166);
+    }
+}
+
+.main {
+    height: 100%;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+}
+
+.content404 {
+    font-size: 40px;
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: center;
+    color: red;
+}
+
+.hello {
+    text-align: center;
+    border: 2px solid rgb(191, 172, 150);
+    margin: 15px 15px 0 15px;
+    border-radius: 10px;
+}
+
+.helloH {
+    font-size: 40px;
+    margin: 0;
+    margin-top: 5px;
+    text-decoration: underline;
+}
+
+.helloP {
+    font-size: 25px;
+    padding: 10px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.news {
+    text-align: center;
+    margin: 15px;
+    border: 2px solid rgb(191, 172, 150);
+    border-radius: 10px;
+}
+
+.newsH {
+    font-size: 40px;
+    margin: 0;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.swiper {
+    max-width: 1200px;
+    height: 400px;
+    margin: 0 auto;
+    justify-content: center;  
+}
+
+.swiper-slide {
+    width: 1198px !important;
+    height: 99% !important;
+}
+
+.slideContent {
+    display: flex;
+    padding: 20px;
+}
+
+.news-foto {
+    width: 350px;
+    height: 350px;
+    float: left;
+    border-radius: 10px;
+}
+
+.news-content {
+    padding: 30px;
+}
+
+.news-header {
+    margin: 0;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.news-text {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.houses {
+    margin: 0 15px 15px 15px;
+    border: 2px solid rgb(191, 172, 150);
+    border-radius: 10px;
+    text-align: center;
+    height: 760px;
+}
+
+.houses-scroll {
+    max-height: 630px;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.housesH {
+    font-size: 40px;
+    text-decoration: underline;
+}
+
+.houses-titel {
+    font-size: 30px;
+}
+
+.houses-foto {
+    height: 200px;
+    width: 200px;
+    margin-right: 50px;
+}
+.houses-list {
+    margin: 0;
+    padding: 0;
+    margin: 0 40px 0 40px;
+}
+
+.houses-list-item {
+    list-style: none;
+    border-bottom: 2px solid rgb(60, 129, 166);
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+}
+
+.houses-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.help {
+    height: 100%;
+    margin-bottom: 20px;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+}
+
+.help-header {
+    font-size: 60px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.help-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 49% 49%;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "feed medicines"
+    "ammunition medicines"
+    "household rags";
+}
+
+.header-needs {
+    text-align: center;
+    font-size: 30px;    
+}
+
+.feed {
+    border: 2px solid rgba(255, 222, 182, 0.7);
+    border-radius: 5px;
+    grid-area: feed;
+    margin-bottom: 10px;
+    background-color: rgba(255, 222, 182, 0.4);
+}
+
+.medicines {
+    border: 2px solid rgb(181, 191, 150, 0.5);
+    border-radius: 5px;
+    grid-area: medicines;
+    margin-bottom: 10px;
+    background-color: rgb(245, 255, 215, 0.5);
+}
+
+.ammunition {
+    border: 2px solid rgb(191, 150, 181, 0.7);
+    border-radius: 5px;
+    grid-area: ammunition;
+    margin-bottom: 10px;
+    background-color: rgba(255, 215, 245, 0.5);
+}
+
+.household {
+    border: 2px solid rgb(203, 237, 255, 1);
+    border-radius: 5px;
+    grid-area: household;
+    background-color: rgb(203, 237, 255, 0.5);
+}
+
+.rags {
+    border: 2px solid rgb(0, 0, 0, 0.2);
+    border-radius: 5px;
+    grid-area: rags;
+    background-color: rgba(66, 66, 66, 0.1);
+}
+
+.help-list {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.help-list-item {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.help-list-item-med {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.help-list-item-house {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.not-need {
+    margin-left: 40px;
+    margin-right: 20px;
+    font-size: 20px;
+    color: rgb(219, 74, 93);    
+}
+
+.visitors {
+    height: 100%;
+    margin-bottom: 20px;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.visitors-header {
+    font-size: 60px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.visitiors-rules {
+    border-bottom: 3px solid rgb(191, 150, 181, 0.7);
+    padding-left: 15px;
+    
+}
+
+.rules-header {
+    font-size: 25px;
+}
+
+.rules-text {
+    font-size: 18px;
+}
+
+.rules-list {
+    margin: 20px;
+    padding: 0;
+}
+
+.rules-list-item {
+    font-size: 18px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+
+.conditions {
+    height: 100%;
+    margin-bottom: 20px;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.conditions-header {
+    font-size: 60px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.conditions-subtitle {
+    font-size: 30px;
+}
+
+.conditions-text {
+    font-size: 25px;
+}
+
+.conditions-list-item {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.pets {
+    height: 100%;
+    margin-bottom: 20px;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.pets-header {
+    font-size: 60px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.questionnaires {
+    border: 1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.questionnaires-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+    border: 1px solid black;
+    width: 45%;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.questionnaires-foto {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+.questionnaires-info {
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    min-height: 270px;
+}
+
+.questionnaires-byname {
+    width: 100%;
+}
+
+.photos-header {
+    font-size: 60px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.auth {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 1593px;
+    margin-top: 50px;   
+}
+
+.auth-titel {
+    font-size: 40px;
+}
+
+.auth-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: rgb(60, 129, 166, 0.9);
+    position: absolute;
+}
+
+.form-auth {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 1410px;
+    top: 150px;
+}
+
+.auth-tab {
+    border-collapse: separate;
+    border-spacing: 15px 5px;
+}
+
+.log-pass {
+    height: 20px;
+    border: none;
+    border-radius: 3px;
+    padding-left: 10px;
+}
+
+.auth-btn {
+    margin-top: 10px;
+    background-color: rgb(245, 255, 215, 0.5);
+    border: 2px solid rgb(181, 191, 150);
+    border-radius: 3px;
+    width: 100px;
+    height: 30px;  
+}
+
+.account {
+    height: 1000px;
+    display: grid;
+    grid-template-columns: 75% 24.3%;
+    grid-template-rows: 100px;
+    grid-template-areas: 
+    "volunteers account-card"
+    "chat account-card";
+    gap: 10px;
+}
+
+.account-menu {
+    grid-area: volunteers;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+}
+.account-card {
+    grid-area: account-card;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+    background-color: rgb(245, 255, 215, 0.7);
+}
+.account-main-content { 
+    grid-area: chat;
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.card-avatar {
+    border: 2px solid rgb(60, 129, 166);
+    border-radius: 50px;
+    margin: auto;
+    margin-top: 20px;
+    width: 70%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+}
+
+.card-name {
+    text-align: center;
+}
+
+.card-info {
+    width: 80%;
+    margin: auto;
+    font-size: 17px;
+    border-top: 2px solid rgb(60, 129, 166); 
+    border-bottom: 2px solid rgb(60, 129, 166);  
+}
+
+.friends {
+    text-align: center;
+    width: 80%;
+    height: 165px;
+    margin: auto;
+    border-bottom: 2px solid rgb(60, 129, 166);
+}
+
+.friends-as {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(161, 222, 255) rgb(60, 129, 166);
+
+}
+
+.friend {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+    & h4  {
+        margin: 0;
+        margin-top: 10px;
+    }
+}
+
+.friend:not(:last-child) {
+    margin-right: 25px;
+}
+
+.friend-avatar {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 20px;
+}

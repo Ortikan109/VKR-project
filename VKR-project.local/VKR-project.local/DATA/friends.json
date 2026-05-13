@@ -1,0 +1,42 @@
+[
+  {
+    "user_one_id":12,
+    "user_two_id":13
+  },
+  {
+    "user_one_id":12,
+    "user_two_id":17
+  },
+  {
+    "user_one_id":12,
+    "user_two_id":23
+  },
+  {
+    "user_one_id":12,
+    "user_two_id":27
+  },
+  {
+    "user_one_id":12,
+    "user_two_id":31
+  },
+
+
+  {
+    "user_one_id":13,
+    "user_two_id":17
+  },
+  {
+    "user_one_id":13,
+    "user_two_id":27
+  },
+  {
+    "user_one_id":13,
+    "user_two_id":31
+  },
+
+
+  {
+    "user_one_id":17,
+    "user_two_id":27
+  }
+]
